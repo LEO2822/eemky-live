@@ -1,0 +1,401 @@
+{
+ "source": "claude-code",
+ "snapshot": "2026-11-29",
+ "updatedAt": "2026-11-28T21:18:32Z",
+ "from": "2026-10-09",
+ "to": "2026-11-29",
+ "total": 5592192213,
+ "days": [
+  {
+   "date": "2026-10-09",
+   "tokens": 5447209,
+   "input": 297328,
+   "cached": 5085821,
+   "output": 64060,
+   "models": {
+    "claude-opus-5-5": 5233204,
+    "claude-fable-5-1": 214005
+   }
+  },
+  {
+   "date": "2026-10-16",
+   "tokens": 13958437,
+   "input": 1010241,
+   "cached": 12869384,
+   "output": 78812,
+   "models": {
+    "claude-opus-5-5": 12736106,
+    "claude-haiku-5-5": 904211,
+    "claude-fable-5-1": 318120
+   }
+  },
+  {
+   "date": "2026-10-17",
+   "tokens": 4271747,
+   "input": 469463,
+   "cached": 3764465,
+   "output": 37819,
+   "models": {
+    "claude-opus-5-5": 4018690,
+    "claude-fable-5-1": 253057
+   }
+  },
+  {
+   "date": "2026-10-18",
+   "tokens": 126555092,
+   "input": 3640272,
+   "cached": 122533008,
+   "output": 381812,
+   "models": {
+    "claude-opus-5-5": 124875406,
+    "claude-fable-5-1": 1679686
+   }
+  },
+  {
+   "date": "2026-10-19",
+   "tokens": 66564010,
+   "input": 1436960,
+   "cached": 64944986,
+   "output": 182064,
+   "models": {
+    "claude-opus-5-5": 65580416,
+    "claude-fable-5-1": 983594
+   }
+  },
+  {
+   "date": "2026-10-20",
+   "tokens": 75375084,
+   "input": 995499,
+   "cached": 74209318,
+   "output": 170267,
+   "models": {
+    "claude-opus-5-5": 75244025,
+    "claude-fable-5-1": 131059
+   }
+  },
+  {
+   "date": "2026-10-21",
+   "tokens": 126676320,
+   "input": 4113437,
+   "cached": 122200337,
+   "output": 362546,
+   "models": {
+    "claude-opus-5-5": 123277506,
+    "claude-fable-5-1": 2083508,
+    "claude-haiku-5-5": 1315306
+   }
+  },
+  {
+   "date": "2026-10-22",
+   "tokens": 43506762,
+   "input": 1750105,
+   "cached": 41614168,
+   "output": 142489,
+   "models": {
+    "claude-opus-5-5": 42830475,
+    "claude-fable-5-1": 676287
+   }
+  },
+  {
+   "date": "2026-10-23",
+   "tokens": 95686538,
+   "input": 3704304,
+   "cached": 91418037,
+   "output": 564197,
+   "models": {
+    "claude-opus-5-5": 93476882,
+    "claude-fable-5-1": 2209656
+   }
+  },
+  {
+   "date": "2026-10-24",
+   "tokens": 4183317,
+   "input": 612339,
+   "cached": 3488345,
+   "output": 82633,
+   "models": {
+    "claude-opus-5-5": 3847524,
+    "claude-fable-5-1": 335793
+   }
+  },
+  {
+   "date": "2026-10-26",
+   "tokens": 535350437,
+   "input": 18870759,
+   "cached": 513820385,
+   "output": 2659293,
+   "models": {
+    "claude-opus-5-5": 521490013,
+    "claude-fable-5-1": 10052945,
+    "claude-sonnet-5-5": 3807479
+   }
+  },
+  {
+   "date": "2026-10-27",
+   "tokens": 393480026,
+   "input": 10237177,
+   "cached": 381698331,
+   "output": 1544518,
+   "models": {
+    "claude-opus-5-5": 370071790,
+    "claude-fable-5-1": 23408236
+   }
+  },
+  {
+   "date": "2026-10-28",
+   "tokens": 683994139,
+   "input": 22500895,
+   "cached": 658639673,
+   "output": 2853571,
+   "models": {
+    "claude-opus-5-5": 672957601,
+    "claude-fable-5-1": 11036538
+   }
+  },
+  {
+   "date": "2026-10-29",
+   "tokens": 16830829,
+   "input": 464016,
+   "cached": 16250894,
+   "output": 115919,
+   "models": {
+    "claude-opus-5-5": 16684550,
+    "claude-fable-5-1": 146279
+   }
+  },
+  {
+   "date": "2026-10-30",
+   "tokens": 28948097,
+   "input": 2233237,
+   "cached": 26274416,
+   "output": 440444,
+   "models": {
+    "claude-opus-5-5": 28090829,
+    "claude-fable-5-1": 857268
+   }
+  },
+  {
+   "date": "2026-10-31",
+   "tokens": 28459060,
+   "input": 1857073,
+   "cached": 26415570,
+   "output": 186417,
+   "models": {
+    "claude-opus-5-5": 27798494,
+    "claude-fable-5-1": 660566
+   }
+  },
+  {
+   "date": "2026-11-01",
+   "tokens": 160705265,
+   "input": 10653091,
+   "cached": 148305439,
+   "output": 1746735,
+   "models": {
+    "claude-opus-5-5": 154913397,
+    "claude-fable-5-1": 5791868
+   }
+  },
+  {
+   "date": "2026-11-02",
+   "tokens": 8345895,
+   "input": 500221,
+   "cached": 7795021,
+   "output": 50653,
+   "models": {
+    "claude-opus-5-5": 7676214,
+    "claude-haiku-5-5": 572280,
+    "claude-fable-5-1": 97401
+   }
+  },
+  {
+   "date": "2026-11-03",
+   "tokens": 25381950,
+   "input": 198528,
+   "cached": 25128905,
+   "output": 54517,
+   "models": {
+    "claude-opus-5-5": 25381950
+   }
+  },
+  {
+   "date": "2026-11-05",
+   "tokens": 28481966,
+   "input": 1020158,
+   "cached": 27350177,
+   "output": 111631,
+   "models": {
+    "claude-opus-5-5": 28298619,
+    "claude-fable-5-1": 183347
+   }
+  },
+  {
+   "date": "2026-11-09",
+   "tokens": 803268,
+   "input": 77802,
+   "cached": 717018,
+   "output": 8448,
+   "models": {
+    "claude-opus-5-5": 803268
+   }
+  },
+  {
+   "date": "2026-11-13",
+   "tokens": 63512274,
+   "input": 2662123,
+   "cached": 60551348,
+   "output": 298803,
+   "models": {
+    "claude-fable-5-2": 61966255,
+    "claude-opus-5-5": 1546019
+   }
+  },
+  {
+   "date": "2026-11-14",
+   "tokens": 2814189,
+   "input": 213646,
+   "cached": 2584759,
+   "output": 15784,
+   "models": {
+    "claude-opus-5-5": 2814189
+   }
+  },
+  {
+   "date": "2026-11-15",
+   "tokens": 98281186,
+   "input": 4402046,
+   "cached": 93262606,
+   "output": 616534,
+   "models": {
+    "claude-fable-5-2": 50368710,
+    "claude-opus-5-5": 47119424,
+    "claude-haiku-5-5": 410292,
+    "claude-mythos-5-2": 382760
+   }
+  },
+  {
+   "date": "2026-11-16",
+   "tokens": 426851857,
+   "input": 14974545,
+   "cached": 409699260,
+   "output": 2178052,
+   "models": {
+    "claude-fable-5-2": 400285036,
+    "claude-opus-5-5": 24552738,
+    "claude-mythos-5-2": 1186458,
+    "claude-sonnet-5-5": 761536,
+    "claude-haiku-5-5": 66089
+   }
+  },
+  {
+   "date": "2026-11-17",
+   "tokens": 175227686,
+   "input": 6255178,
+   "cached": 168214411,
+   "output": 758097,
+   "models": {
+    "claude-opus-5-5": 97273443,
+    "claude-fable-5-2": 76898404,
+    "claude-mythos-5-2": 993207,
+    "claude-haiku-5-5": 62632
+   }
+  },
+  {
+   "date": "2026-11-18",
+   "tokens": 363386997,
+   "input": 13986019,
+   "cached": 347448604,
+   "output": 1952374,
+   "models": {
+    "claude-opus-5-5": 224702185,
+    "claude-fable-5-2": 138684812
+   }
+  },
+  {
+   "date": "2026-11-19",
+   "tokens": 696302654,
+   "input": 18974036,
+   "cached": 674421514,
+   "output": 2907104,
+   "models": {
+    "claude-opus-5-5": 515700497,
+    "claude-fable-5-2": 180602157
+   }
+  },
+  {
+   "date": "2026-11-21",
+   "tokens": 443762587,
+   "input": 4561062,
+   "cached": 438419548,
+   "output": 781977,
+   "models": {
+    "claude-opus-5-5": 442774447,
+    "claude-fable-5-2": 988140
+   }
+  },
+  {
+   "date": "2026-11-22",
+   "tokens": 361718145,
+   "input": 11672679,
+   "cached": 348305522,
+   "output": 1739944,
+   "models": {
+    "claude-opus-5-5": 329219917,
+    "claude-fable-5-2": 32498228
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "tokens": 14910687,
+   "input": 872119,
+   "cached": 13911193,
+   "output": 127375,
+   "models": {
+    "claude-opus-5-5": 14434453,
+    "claude-fable-5-2": 476234
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "tokens": 5982390,
+   "input": 347928,
+   "cached": 5592488,
+   "output": 41974,
+   "models": {
+    "claude-opus-5-5": 5982390
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "tokens": 460444248,
+   "input": 15862421,
+   "cached": 442182412,
+   "output": 2399415,
+   "models": {
+    "claude-opus-5-5": 442238386,
+    "claude-fable-5-2": 18050592,
+    "claude-haiku-5-5": 155270
+   }
+  },
+  {
+   "date": "2026-11-28",
+   "tokens": 373417,
+   "input": 78015,
+   "cached": 293186,
+   "output": 2216,
+   "models": {
+    "claude-opus-5-5": 373417
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "tokens": 5618448,
+   "input": 183616,
+   "cached": 5409093,
+   "output": 25739,
+   "models": {
+    "claude-opus-5-5": 5618448
+   }
+  }
+ ]
+}

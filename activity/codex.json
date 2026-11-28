@@ -1,0 +1,956 @@
+{
+ "source": "codex",
+ "snapshot": "2026-11-29",
+ "updatedAt": "2026-11-28T21:18:32Z",
+ "from": "2026-08-01",
+ "to": "2026-11-29",
+ "total": 3183164404,
+ "days": [
+  {
+   "date": "2026-08-01",
+   "tokens": 46714,
+   "input": 32874,
+   "cached": 13824,
+   "output": 16,
+   "models": {
+    "gpt-5.6-sol": 46714
+   }
+  },
+  {
+   "date": "2026-08-05",
+   "tokens": 2432460,
+   "input": 115864,
+   "cached": 2304768,
+   "output": 11828,
+   "models": {
+    "gpt-5.6-sol": 2391550,
+    "codex-auto-review": 40910
+   }
+  },
+  {
+   "date": "2026-08-07",
+   "tokens": 271477,
+   "input": 50653,
+   "cached": 219392,
+   "output": 1432,
+   "models": {
+    "gpt-5.6-sol": 271477
+   }
+  },
+  {
+   "date": "2026-08-11",
+   "tokens": 5614901,
+   "input": 335954,
+   "cached": 5248000,
+   "output": 30947,
+   "models": {
+    "gpt-5.6-sol": 5614901
+   }
+  },
+  {
+   "date": "2026-08-13",
+   "tokens": 2444706,
+   "input": 214541,
+   "cached": 2209280,
+   "output": 20885,
+   "models": {
+    "gpt-5.6-sol": 2444706
+   }
+  },
+  {
+   "date": "2026-08-17",
+   "tokens": 1803215,
+   "input": 171082,
+   "cached": 1617408,
+   "output": 14725,
+   "models": {
+    "gpt-5.6-sol": 1803215
+   }
+  },
+  {
+   "date": "2026-08-18",
+   "tokens": 843826,
+   "input": 174151,
+   "cached": 663040,
+   "output": 6635,
+   "models": {
+    "gpt-5.6-sol": 843826
+   }
+  },
+  {
+   "date": "2026-08-19",
+   "tokens": 16111707,
+   "input": 736551,
+   "cached": 15336192,
+   "output": 38964,
+   "models": {
+    "gpt-5.6-sol": 15248631,
+    "codex-auto-review": 863076
+   }
+  },
+  {
+   "date": "2026-08-20",
+   "tokens": 834781,
+   "input": 84611,
+   "cached": 748288,
+   "output": 1882,
+   "models": {
+    "gpt-5.6-sol": 756955,
+    "codex-auto-review": 77826
+   }
+  },
+  {
+   "date": "2026-09-03",
+   "tokens": 1825939,
+   "input": 69125,
+   "cached": 1749504,
+   "output": 7310,
+   "models": {
+    "gpt-5.6-sol": 1825939
+   }
+  },
+  {
+   "date": "2026-09-05",
+   "tokens": 16095038,
+   "input": 409649,
+   "cached": 15659392,
+   "output": 25997,
+   "models": {
+    "gpt-6-astra": 15060050,
+    "codex-auto-review": 1034988
+   }
+  },
+  {
+   "date": "2026-09-06",
+   "tokens": 68964238,
+   "input": 1454523,
+   "cached": 67424128,
+   "output": 85587,
+   "models": {
+    "gpt-5.6-sol": 42503926,
+    "gpt-6-astra": 25729536,
+    "codex-auto-review": 730776
+   }
+  },
+  {
+   "date": "2026-09-07",
+   "tokens": 23935348,
+   "input": 806001,
+   "cached": 23088384,
+   "output": 40963,
+   "models": {
+    "gpt-6-astra": 18439267,
+    "codex-auto-review": 5496081
+   }
+  },
+  {
+   "date": "2026-09-08",
+   "tokens": 7199794,
+   "input": 258818,
+   "cached": 6919936,
+   "output": 21040,
+   "models": {
+    "gpt-6-astra": 6932738,
+    "codex-auto-review": 267056
+   }
+  },
+  {
+   "date": "2026-09-10",
+   "tokens": 8336980,
+   "input": 358934,
+   "cached": 7932928,
+   "output": 45118,
+   "models": {
+    "gpt-6-astra": 8224029,
+    "codex-auto-review": 112951
+   }
+  },
+  {
+   "date": "2026-09-11",
+   "tokens": 118418371,
+   "input": 1445286,
+   "cached": 116882560,
+   "output": 90525,
+   "models": {
+    "gpt-6-astra": 117155947,
+    "codex-auto-review": 1262424
+   }
+  },
+  {
+   "date": "2026-09-12",
+   "tokens": 41545755,
+   "input": 1340497,
+   "cached": 40129920,
+   "output": 75338,
+   "models": {
+    "gpt-6-astra": 39339224,
+    "codex-auto-review": 2206531
+   }
+  },
+  {
+   "date": "2026-09-13",
+   "tokens": 3542234,
+   "input": 516617,
+   "cached": 3018112,
+   "output": 7505,
+   "models": {
+    "gpt-5.6-terra": 3475908,
+    "codex-auto-review": 66326
+   }
+  },
+  {
+   "date": "2026-09-14",
+   "tokens": 395730,
+   "input": 191285,
+   "cached": 204160,
+   "output": 285,
+   "models": {
+    "gpt-5.6-terra": 395730
+   }
+  },
+  {
+   "date": "2026-09-15",
+   "tokens": 99994422,
+   "input": 2385076,
+   "cached": 97425920,
+   "output": 183426,
+   "models": {
+    "gpt-6-astra": 97821458,
+    "codex-auto-review": 2172964
+   }
+  },
+  {
+   "date": "2026-09-16",
+   "tokens": 827893,
+   "input": 317499,
+   "cached": 506624,
+   "output": 3770,
+   "models": {
+    "gpt-6-astra": 492577,
+    "gpt-5.6-terra": 311531,
+    "codex-auto-review": 23785
+   }
+  },
+  {
+   "date": "2026-09-17",
+   "tokens": 68982286,
+   "input": 2385114,
+   "cached": 66296064,
+   "output": 301108,
+   "models": {
+    "gpt-6-astra": 66825583,
+    "codex-auto-review": 1677819,
+    "gpt-5.6-terra": 478884
+   }
+  },
+  {
+   "date": "2026-09-19",
+   "tokens": 470863,
+   "input": 230991,
+   "cached": 239360,
+   "output": 512,
+   "models": {
+    "gpt-5.6-terra": 445151,
+    "codex-auto-review": 25712
+   }
+  },
+  {
+   "date": "2026-09-20",
+   "tokens": 71058360,
+   "input": 2028739,
+   "cached": 68872064,
+   "output": 157557,
+   "models": {
+    "gpt-5.6-sol": 42496474,
+    "gpt-6-astra": 24592692,
+    "codex-auto-review": 3969194
+   }
+  },
+  {
+   "date": "2026-09-21",
+   "tokens": 809492,
+   "input": 195001,
+   "cached": 613888,
+   "output": 603,
+   "models": {
+    "gpt-5.6-terra": 779622,
+    "codex-auto-review": 29870
+   }
+  },
+  {
+   "date": "2026-09-22",
+   "tokens": 32050105,
+   "input": 896575,
+   "cached": 31090048,
+   "output": 63482,
+   "models": {
+    "gpt-6-astra": 30051135,
+    "codex-auto-review": 1638171,
+    "gpt-5.6-terra": 360799
+   }
+  },
+  {
+   "date": "2026-09-23",
+   "tokens": 33344590,
+   "input": 1517654,
+   "cached": 31790336,
+   "output": 36600,
+   "models": {
+    "gpt-6-astra": 24421978,
+    "codex-auto-review": 8121715,
+    "gpt-5.6-terra": 800897
+   }
+  },
+  {
+   "date": "2026-09-24",
+   "tokens": 2804849,
+   "input": 120578,
+   "cached": 2680704,
+   "output": 3567,
+   "models": {
+    "gpt-6-astra": 2708281,
+    "codex-auto-review": 96568
+   }
+  },
+  {
+   "date": "2026-09-25",
+   "tokens": 34189708,
+   "input": 949945,
+   "cached": 33213824,
+   "output": 25939,
+   "models": {
+    "gpt-6-astra": 26644089,
+    "codex-auto-review": 7545619
+   }
+  },
+  {
+   "date": "2026-09-26",
+   "tokens": 7481912,
+   "input": 363326,
+   "cached": 7106944,
+   "output": 11642,
+   "models": {
+    "gpt-6-astra": 7239932,
+    "codex-auto-review": 241980
+   }
+  },
+  {
+   "date": "2026-09-28",
+   "tokens": 446575,
+   "input": 149403,
+   "cached": 296960,
+   "output": 212,
+   "models": {
+    "gpt-6-astra": 446575
+   }
+  },
+  {
+   "date": "2026-09-29",
+   "tokens": 312688,
+   "input": 203,
+   "cached": 312320,
+   "output": 165,
+   "models": {
+    "gpt-6-astra": 312688
+   }
+  },
+  {
+   "date": "2026-09-30",
+   "tokens": 687312,
+   "input": 219861,
+   "cached": 466432,
+   "output": 1019,
+   "models": {
+    "gpt-6-astra": 509844,
+    "gpt-6.1-sol": 177468
+   }
+  },
+  {
+   "date": "2026-10-01",
+   "tokens": 822722,
+   "input": 223027,
+   "cached": 599168,
+   "output": 527,
+   "models": {
+    "gpt-6-astra": 756207,
+    "codex-auto-review": 66515
+   }
+  },
+  {
+   "date": "2026-10-02",
+   "tokens": 395809,
+   "input": 198030,
+   "cached": 197632,
+   "output": 147,
+   "models": {
+    "gpt-6-astra": 395809
+   }
+  },
+  {
+   "date": "2026-10-03",
+   "tokens": 2113155,
+   "input": 415679,
+   "cached": 1692800,
+   "output": 4676,
+   "models": {
+    "gpt-6.1-sol": 1697144,
+    "gpt-6-astra": 416011
+   }
+  },
+  {
+   "date": "2026-10-04",
+   "tokens": 417503,
+   "input": 323,
+   "cached": 417024,
+   "output": 156,
+   "models": {
+    "gpt-6-astra": 417503
+   }
+  },
+  {
+   "date": "2026-10-05",
+   "tokens": 8317141,
+   "input": 697803,
+   "cached": 7602816,
+   "output": 16522,
+   "models": {
+    "gpt-6.1-sol": 7327339,
+    "codex-auto-review": 570281,
+    "gpt-6-astra": 419521
+   }
+  },
+  {
+   "date": "2026-10-06",
+   "tokens": 1322465,
+   "input": 163378,
+   "cached": 1153152,
+   "output": 5935,
+   "models": {
+    "gpt-6.1-sol": 800436,
+    "gpt-6-astra": 429427,
+    "codex-auto-review": 92602
+   }
+  },
+  {
+   "date": "2026-10-07",
+   "tokens": 446888,
+   "input": 222988,
+   "cached": 223744,
+   "output": 156,
+   "models": {
+    "gpt-6-astra": 446888
+   }
+  },
+  {
+   "date": "2026-10-08",
+   "tokens": 1452120,
+   "input": 159329,
+   "cached": 1285760,
+   "output": 7031,
+   "models": {
+    "gpt-6.1-sol": 840386,
+    "gpt-6-astra": 461783,
+    "codex-auto-review": 149951
+   }
+  },
+  {
+   "date": "2026-10-09",
+   "tokens": 1659233,
+   "input": 102342,
+   "cached": 1554304,
+   "output": 2587,
+   "models": {
+    "gpt-6.1-sol": 1159644,
+    "gpt-6-astra": 475795,
+    "codex-auto-review": 23794
+   }
+  },
+  {
+   "date": "2026-10-10",
+   "tokens": 590101,
+   "input": 328601,
+   "cached": 260864,
+   "output": 636,
+   "models": {
+    "gpt-6-astra": 347375,
+    "gpt-6.1-sol": 242726
+   }
+  },
+  {
+   "date": "2026-10-11",
+   "tokens": 103969,
+   "input": 52160,
+   "cached": 51712,
+   "output": 97,
+   "models": {
+    "gpt-6-astra": 103969
+   }
+  },
+  {
+   "date": "2026-10-12",
+   "tokens": 105348,
+   "input": 52896,
+   "cached": 52352,
+   "output": 100,
+   "models": {
+    "gpt-6-astra": 105348
+   }
+  },
+  {
+   "date": "2026-10-13",
+   "tokens": 195087,
+   "input": 98721,
+   "cached": 96128,
+   "output": 238,
+   "models": {
+    "gpt-6-astra": 106730,
+    "gpt-6.1-sol": 88357
+   }
+  },
+  {
+   "date": "2026-10-14",
+   "tokens": 120578,
+   "input": 409,
+   "cached": 120064,
+   "output": 105,
+   "models": {
+    "gpt-6-astra": 120578
+   }
+  },
+  {
+   "date": "2026-10-15",
+   "tokens": 134424,
+   "input": 433,
+   "cached": 133888,
+   "output": 103,
+   "models": {
+    "gpt-6-astra": 134424
+   }
+  },
+  {
+   "date": "2026-10-16",
+   "tokens": 148278,
+   "input": 461,
+   "cached": 147712,
+   "output": 105,
+   "models": {
+    "gpt-6-astra": 148278
+   }
+  },
+  {
+   "date": "2026-10-17",
+   "tokens": 168248,
+   "input": 84315,
+   "cached": 83840,
+   "output": 93,
+   "models": {
+    "gpt-6-luna": 168248
+   }
+  },
+  {
+   "date": "2026-10-18",
+   "tokens": 453294,
+   "input": 92288,
+   "cached": 360320,
+   "output": 686,
+   "models": {
+    "gpt-6-luna": 453294
+   }
+  },
+  {
+   "date": "2026-10-19",
+   "tokens": 50877983,
+   "input": 2038774,
+   "cached": 48749696,
+   "output": 89513,
+   "models": {
+    "gpt-6.1-sol": 43483840,
+    "codex-auto-review": 6982012,
+    "gpt-6-luna": 412131
+   }
+  },
+  {
+   "date": "2026-10-20",
+   "tokens": 6980993,
+   "input": 365062,
+   "cached": 6609152,
+   "output": 6779,
+   "models": {
+    "gpt-6.1-sol": 6596810,
+    "codex-auto-review": 384183
+   }
+  },
+  {
+   "date": "2026-10-21",
+   "tokens": 864953284,
+   "input": 33547956,
+   "cached": 828516352,
+   "output": 2888976,
+   "models": {
+    "gpt-6.1-sol": 864817183,
+    "codex-auto-review": 136101
+   }
+  },
+  {
+   "date": "2026-10-23",
+   "tokens": 22140150,
+   "input": 2401909,
+   "cached": 19660928,
+   "output": 77313,
+   "models": {
+    "gpt-6.1-sol": 17578513,
+    "codex-auto-review": 3468496,
+    "gpt-6-luna": 1093141
+   }
+  },
+  {
+   "date": "2026-10-24",
+   "tokens": 11283643,
+   "input": 964927,
+   "cached": 10136192,
+   "output": 182524,
+   "models": {
+    "gpt-6-luna": 9554178,
+    "codex-auto-review": 1390561,
+    "gpt-6.1-sol": 338904
+   }
+  },
+  {
+   "date": "2026-10-25",
+   "tokens": 389889,
+   "input": 40757,
+   "cached": 348800,
+   "output": 332,
+   "models": {
+    "gpt-6.1-sol": 264493,
+    "codex-auto-review": 125396
+   }
+  },
+  {
+   "date": "2026-10-26",
+   "tokens": 112588451,
+   "input": 4160180,
+   "cached": 107945344,
+   "output": 482927,
+   "models": {
+    "gpt-6.1-sol": 93976207,
+    "codex-auto-review": 18612244
+   }
+  },
+  {
+   "date": "2026-10-27",
+   "tokens": 93389784,
+   "input": 4076670,
+   "cached": 88880128,
+   "output": 432986,
+   "models": {
+    "gpt-6.1-sol": 83594826,
+    "codex-auto-review": 9794958
+   }
+  },
+  {
+   "date": "2026-10-28",
+   "tokens": 147445264,
+   "input": 6058534,
+   "cached": 140673536,
+   "output": 713194,
+   "models": {
+    "gpt-6.1-sol": 136908224,
+    "codex-auto-review": 10537040
+   }
+  },
+  {
+   "date": "2026-10-29",
+   "tokens": 3971367,
+   "input": 157533,
+   "cached": 3809280,
+   "output": 4554,
+   "models": {
+    "gpt-6.1-sol": 3888255,
+    "codex-auto-review": 83112
+   }
+  },
+  {
+   "date": "2026-10-30",
+   "tokens": 3904307,
+   "input": 360969,
+   "cached": 3541376,
+   "output": 1962,
+   "models": {
+    "gpt-6.1-sol": 3823251,
+    "codex-auto-review": 81056
+   }
+  },
+  {
+   "date": "2026-10-31",
+   "tokens": 5596805,
+   "input": 385464,
+   "cached": 5208576,
+   "output": 2765,
+   "models": {
+    "gpt-6.1-sol": 5062859,
+    "codex-auto-review": 533946
+   }
+  },
+  {
+   "date": "2026-11-01",
+   "tokens": 30720709,
+   "input": 2506302,
+   "cached": 28026752,
+   "output": 187655,
+   "models": {
+    "gpt-6.1-sol": 23617312,
+    "gpt-6.1-terra": 3728536,
+    "codex-auto-review": 3374861
+   }
+  },
+  {
+   "date": "2026-11-02",
+   "tokens": 5535865,
+   "input": 413360,
+   "cached": 5120128,
+   "output": 2377,
+   "models": {
+    "gpt-6.1-sol": 5002969,
+    "codex-auto-review": 532896
+   }
+  },
+  {
+   "date": "2026-11-03",
+   "tokens": 4156179,
+   "input": 417639,
+   "cached": 3737088,
+   "output": 1452,
+   "models": {
+    "gpt-6.1-sol": 4119461,
+    "codex-auto-review": 36718
+   }
+  },
+  {
+   "date": "2026-11-04",
+   "tokens": 1247305,
+   "input": 441701,
+   "cached": 805376,
+   "output": 228,
+   "models": {
+    "gpt-6.1-sol": 1208935,
+    "codex-auto-review": 38370
+   }
+  },
+  {
+   "date": "2026-11-05",
+   "tokens": 86760584,
+   "input": 2734589,
+   "cached": 83923584,
+   "output": 102411,
+   "models": {
+    "gpt-6.1-sol": 57057182,
+    "codex-auto-review": 29703402
+   }
+  },
+  {
+   "date": "2026-11-06",
+   "tokens": 1099683,
+   "input": 56714,
+   "cached": 1040384,
+   "output": 2585,
+   "models": {
+    "gpt-6.1-sol": 962345,
+    "codex-auto-review": 137338
+   }
+  },
+  {
+   "date": "2026-11-08",
+   "tokens": 19831913,
+   "input": 1058278,
+   "cached": 18743168,
+   "output": 30467,
+   "models": {
+    "gpt-6.1-sol": 17032445,
+    "codex-auto-review": 2799468
+   }
+  },
+  {
+   "date": "2026-11-09",
+   "tokens": 97511756,
+   "input": 2104418,
+   "cached": 95256448,
+   "output": 150890,
+   "models": {
+    "gpt-6.1-sol": 76423541,
+    "codex-auto-review": 21088215
+   }
+  },
+  {
+   "date": "2026-11-10",
+   "tokens": 51957694,
+   "input": 1382488,
+   "cached": 50512640,
+   "output": 62566,
+   "models": {
+    "gpt-6.1-sol": 42929306,
+    "codex-auto-review": 9028388
+   }
+  },
+  {
+   "date": "2026-11-12",
+   "tokens": 49714904,
+   "input": 788858,
+   "cached": 48869504,
+   "output": 56542,
+   "models": {
+    "gpt-6.1-sol": 40834120,
+    "codex-auto-review": 8880784
+   }
+  },
+  {
+   "date": "2026-11-13",
+   "tokens": 112641242,
+   "input": 1534232,
+   "cached": 110828032,
+   "output": 278978,
+   "models": {
+    "gpt-6.1-sol": 88900184,
+    "codex-auto-review": 23741058
+   }
+  },
+  {
+   "date": "2026-11-14",
+   "tokens": 525813,
+   "input": 122170,
+   "cached": 402688,
+   "output": 955,
+   "models": {
+    "gpt-6.1-sol": 494545,
+    "codex-auto-review": 31268
+   }
+  },
+  {
+   "date": "2026-11-15",
+   "tokens": 749615,
+   "input": 223861,
+   "cached": 524800,
+   "output": 954,
+   "models": {
+    "gpt-6.1-sol": 671559,
+    "codex-auto-review": 78056
+   }
+  },
+  {
+   "date": "2026-11-16",
+   "tokens": 17854681,
+   "input": 951922,
+   "cached": 16884224,
+   "output": 18535,
+   "models": {
+    "gpt-6.1-sol": 16021781,
+    "codex-auto-review": 1832900
+   }
+  },
+  {
+   "date": "2026-11-17",
+   "tokens": 113400717,
+   "input": 2051665,
+   "cached": 111106432,
+   "output": 242620,
+   "models": {
+    "gpt-6.1-sol": 113058185,
+    "gpt-5.6-luna": 318344,
+    "codex-auto-review": 24188
+   }
+  },
+  {
+   "date": "2026-11-18",
+   "tokens": 48761667,
+   "input": 1635408,
+   "cached": 47066240,
+   "output": 60019,
+   "models": {
+    "gpt-6.2-sol": 45298960,
+    "gpt-6.1-sol": 3043173,
+    "codex-auto-review": 419534
+   }
+  },
+  {
+   "date": "2026-11-19",
+   "tokens": 282281041,
+   "input": 7856965,
+   "cached": 273914880,
+   "output": 509196,
+   "models": {
+    "gpt-6.2-sol": 162352057,
+    "codex-auto-review": 117129116,
+    "gpt-6.2-astra": 2088374,
+    "gpt-6.1-terra": 711494
+   }
+  },
+  {
+   "date": "2026-11-21",
+   "tokens": 55402648,
+   "input": 4547461,
+   "cached": 50654336,
+   "output": 200851,
+   "models": {
+    "gpt-6.2-sol": 51841485,
+    "gpt-6.1-sol": 2912224,
+    "codex-auto-review": 648939
+   }
+  },
+  {
+   "date": "2026-11-22",
+   "tokens": 11591029,
+   "input": 1055612,
+   "cached": 10501888,
+   "output": 33529,
+   "models": {
+    "gpt-6.2-sol": 11121829,
+    "codex-auto-review": 469200
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "tokens": 8610719,
+   "input": 477077,
+   "cached": 8128384,
+   "output": 5258,
+   "models": {
+    "gpt-6.2-sol": 8450479,
+    "codex-auto-review": 160240
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "tokens": 148721685,
+   "input": 2925531,
+   "cached": 145533952,
+   "output": 262202,
+   "models": {
+    "gpt-6.2-sol": 139758762,
+    "codex-auto-review": 8962923
+   }
+  },
+  {
+   "date": "2026-11-28",
+   "tokens": 11358941,
+   "input": 911517,
+   "cached": 10424960,
+   "output": 22464,
+   "models": {
+    "gpt-6.2-sol": 6711980,
+    "gpt-6-luna": 4006183,
+    "codex-auto-review": 640778
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "tokens": 6115462,
+   "input": 800606,
+   "cached": 5310592,
+   "output": 4264,
+   "models": {
+    "gpt-6.2-sol": 6065669,
+    "codex-auto-review": 49793
+   }
+  }
+ ]
+}
