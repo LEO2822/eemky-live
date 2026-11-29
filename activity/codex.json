@@ -1,10 +1,10 @@
 {
  "source": "codex",
  "snapshot": "2026-11-29",
- "updatedAt": "2026-11-29T04:19:22Z",
+ "updatedAt": "2026-11-29T10:05:51Z",
  "from": "2026-08-01",
  "to": "2026-11-29",
- "total": 3188633632,
+ "total": 3196539855,
  "days": [
   {
    "date": "2026-08-01",
@@ -943,13 +943,13 @@
   },
   {
    "date": "2026-11-29",
-   "tokens": 11584690,
-   "input": 1214748,
-   "cached": 10361472,
-   "output": 8470,
+   "tokens": 19490913,
+   "input": 1256320,
+   "cached": 18223616,
+   "output": 10977,
    "models": {
-    "gpt-6.2-sol": 11483544,
-    "codex-auto-review": 101146
+    "gpt-6.2-sol": 19324259,
+    "codex-auto-review": 166654
    }
   }
  ]
